@@ -216,5 +216,14 @@ a{color:inherit}
 </footer>
 
 </div>
+<a href="#" id="to-top" aria-label="ページの一番上へ" style="position: fixed; right: 24px; bottom: 24px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: #15181D; color: #fff; text-decoration: none; font-size: 20px; opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 50">↑</a>
+<script>
+(function(){
+  var b=document.getElementById('to-top');
+  function u(){var on=window.scrollY>600;b.style.opacity=on?'1':'0';b.style.pointerEvents=on?'auto':'none';}
+  window.addEventListener('scroll',u,{passive:true});u();
+  b.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
 </body>
 </html>
