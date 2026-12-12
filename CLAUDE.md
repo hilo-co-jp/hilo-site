@@ -25,3 +25,8 @@
 - noindex は 2026/12/12 に外した（祐也さんのOK）。thanks.html だけ noindex のまま
 - 検索・AI向けの情報は index.html の head（title・description・OGP・JSON-LD）、robots.txt、sitemap.xml、llms.txt。中身を変えたら JSON-LD と llms.txt もそろえる
 - ドメイン（DNS）とメールの設定はここでは触らない
+
+## Google広告（2026/12/12〜）
+- 検索広告だけ。1日330円、1クリック上限300円、学会配信の10キーワード（フレーズ一致）、3月末まで
+- Googleタグ GTM-KN6WKNQT を index.html と thanks.html の head に入れてある。消さない
+- お問い合わせは送信に成功すると /thanks.html に移る。広告の成果はこのページが開いた数で数える（URLを変えるとき注意）

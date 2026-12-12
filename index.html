@@ -2,6 +2,13 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN6WKNQT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>学会のライブ配信と医療の映像制作｜株式会社HILO</title>
 <meta name="description" content="学会・シンポジウムのライブ配信とハイブリッド開催を、準備から当日の進行、アーカイブ編集までお引き受けします。患者さん向けの説明動画など医療・教育の映像制作、3DCG・生成AI映像も。東京から全国へ出張します。">
@@ -447,7 +454,7 @@ a{color:inherit}
     e.preventDefault();bt.disabled=true;bt.style.opacity='.6';st.style.color='#4A4E54';st.textContent='送信しています…';
     fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
     .then(function(r){return r.json()}).then(function(d){
-      if(d.success){f.innerHTML='<div style="padding:24px 0"><p class="mono" style="margin:0 0 10px;font-size:12px;color:#D7191F">THANK YOU</p><p style="margin:0 0 8px;font-size:20px;font-weight:700">お問い合わせありがとうございました</p><p style="margin:0;font-size:15px;color:#4A4E54">内容を確認して、担当よりご連絡します。</p></div>';}
+      if(d.success){location.href='/thanks.html';}
       else{throw 0}
     }).catch(function(){bt.disabled=false;bt.style.opacity='1';st.style.color='#D7191F';st.textContent='送信できませんでした。お手数ですが info@hilo.co.jp へメールでお送りください。';});
   });
